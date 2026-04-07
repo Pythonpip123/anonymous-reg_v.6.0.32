@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="stylesheet" href="./modules/common/css/critical.css" />
+  </head>
+
+  <body>
+    <script>
+      var table = 'common';
+      var key = 'shown_adverts';
+      var value = window.storage.get(table, key) || '{}';
+      window.storage.clear(table);
+      window.storage.set(table, key, value);
+      document.location.href = './modules/main/index.html';
+    </script>
+  </body>
+</html>

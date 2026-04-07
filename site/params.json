@@ -1,0 +1,51 @@
+{
+   "index_config" : {
+      "credit_group_list" : "111,161,166",
+      "mnptimeout" : "60",
+      "vqw_qr_auth" : "0"
+   },
+   "region_hierarchy" : [
+      {
+         "id" : "1",
+         "level" : "1",
+         "name" : "Российская Федерация",
+         "regUICalculatedBy" : "0",
+         "type" : "1"
+      },
+      {
+         "id" : "5",
+         "level" : "2",
+         "name" : "Приволжский",
+         "regUICalculatedBy" : "0",
+         "type" : "2"
+      },
+      {
+         "id" : "55",
+         "level" : "3",
+         "name" : "Татарстан",
+         "regUICalculatedBy" : "1",
+         "type" : "8"
+      },
+      {
+         "id" : "1061",
+         "level" : "6",
+         "name" : "Лениногорский",
+         "regUICalculatedBy" : "0",
+         "type" : "10"
+      },
+      {
+         "id" : "4367",
+         "level" : "6",
+         "name" : "Лениногорск",
+         "regUICalculatedBy" : "0",
+         "type" : "5"
+      },
+      {
+         "id" : "591657",
+         "level" : "6",
+         "name" : "Агадуллина",
+         "regUICalculatedBy" : "0",
+         "type" : "0"
+      }
+   ]
+}

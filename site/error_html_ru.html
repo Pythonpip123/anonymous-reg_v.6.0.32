@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <style>
+      .table {
+        width: 1280px;
+        height: 1024px;
+      }
+
+      .table .text {
+        font-size: 62px;
+        font-family: Arial;
+      }
+    </style>
+    <script>
+      var firefox = /Gecko\/ \/17\.0\.1/;
+      var chrome = /Chrome\/49/;
+      var userAgent = navigator.userAgent;
+      if (userAgent.search(firefox) !== -1 || userAgent.search(chrome) !== -1) {
+        document.location.href = './modules/ssk-error/index.html';
+      }
+      setInterval(function() {
+        terminal.processcommand('GetTermID', 'true');
+      }, 5 * 60 * 1000);
+    </script>
+  </head>
+
+  <body>
+    <table class="table">
+      <tr align="center" valign="middle">
+        <td class="text">Извините, сервис временно недоступен.</td>
+      </tr>
+    </table>
+  </body>
+</html>
