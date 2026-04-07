@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<playlists><playlist version="1322331_16575" ftp_home="interface_magitel" terminal="10661950">
+		<page id="index.button_3">
+			<range stopDate="31032029" startDate="04022021">
+				<content fileCRC="E96CCF45" type="widget" value="4704_sberbank_20201112_157.widget" fileLength="1"/>
+			</range>
+			<range stopDate="12012029" startDate="12112020">
+				<content fileCRC="E96CCF45" type="widget" value="4704_sberbank_20201112_157.widget" fileLength="1"/>
+			</range>
+			<range>
+				<content fileCRC="E96CCF45" type="widget" value="4704_sberbank_20201112_157.widget" fileLength="1"/>
+				<content fileCRC="D9ABB7CA" type="script" value="4704_sberbank_20201112_157/banner.js" fileLength="1751"/>
+				<content fileCRC="24EE3256" type="image" value="4704_sberbank_20201112_157/assets/img/button-logo.png" fileLength="5756"/>
+			</range>
+			<range stopDate="31122029" startDate="09042021">
+				<content fileCRC="E96CCF45" type="widget" value="4704_sberbank_20201112_157.widget" fileLength="1"/>
+			</range>
+		</page>
+		<page id="pay.main">
+			<range stopDate="31032029" startDate="26022020">
+				<content fileCRC="E96CCF45" type="widget" value="4690_megafon_20200225_178.widget" fileLength="1" prv_id="34,3,35,8613,38,11590,8615,40,8616,8617,8618,8619,8623,8624,22,11224,11288,26,29"/>
+				<content fileCRC="E96CCF45" type="widget" value="4632_tele2_20200724_178.widget" fileLength="1" prv_id="42"/>
+			</range>
+			<range stopDate="05122030" startDate="01012023">
+				<content fileCRC="E96CCF45" type="widget" value="4632_tele2_20200724_178.widget" fileLength="1" prv_id="42"/>
+			</range>
+			<range>
+				<content fileCRC="7F326451" type="script" value="4690_megafon_20200225_178/banner.js" fileLength="2445"/>
+				<content fileCRC="70CBA2AD" type="script" value="4692_beeline_20200320_178/banner.js" fileLength="2445"/>
+				<content fileCRC="E96CCF45" type="widget" value="4632_tele2_20200724_178.widget" fileLength="1"/>
+				<content fileCRC="E96CCF45" type="widget" value="4690_megafon_20200225_178.widget" fileLength="1"/>
+				<content fileCRC="E96CCF45" type="widget" value="4692_beeline_20200320_178.widget" fileLength="1"/>
+				<content fileCRC="BB1915B1" type="script" value="4632_tele2_20200724_178/banner.js" fileLength="3070"/>
+			</range>
+			<range stopDate="31122029" startDate="01042020">
+				<content fileCRC="E96CCF45" type="widget" value="4632_tele2_20200724_178.widget" fileLength="1" prv_id="42"/>
+				<content fileCRC="E96CCF45" type="widget" value="4690_megafon_20200225_178.widget" fileLength="1" prv_id="34,3,35,8613,38,11590,8615,40,8616,8617,8618,8619,8623,8624,22,11224,11288,26,29"/>
+				<content fileCRC="E96CCF45" type="widget" value="4692_beeline_20200320_178.widget" fileLength="1" prv_id="2"/>
+			</range>
+			<range stopDate="25022029" startDate="05122019">
+				<content fileCRC="E96CCF45" type="widget" value="4632_tele2_20200724_178.widget" fileLength="1" prv_id="42"/>
+			</range>
+		</page>
+		<page id="index.up_left">
+			<range stopDate="31122029" startDate="08012020">
+				<content fileCRC="E96CCF45" type="widget" value="4727_horoscope_20210531_163.widget" fileLength="1"/>
+			</range>
+			<range>
+				<content fileCRC="A715B6BC" type="script" value="4727_horoscope_20210531_163/banner.js" fileLength="3602"/>
+				<content fileCRC="6936A63A" type="script" value="4727_horoscope_20210531_163/bundle.js" fileLength="486395"/>
+				<content fileCRC="1F64F3E3" type="image" value="4727_horoscope_20210531_163/assets/img/banner/bg-163-1.png" fileLength="52271"/>
+				<content fileCRC="66A5C768" type="image" value="4727_horoscope_20210531_163/assets/img/banner/bg-163-2.png" fileLength="9237"/>
+				<content fileCRC="E96CCF45" type="widget" value="4727_horoscope_20210531_163.widget" fileLength="1"/>
+				<content fileCRC="1D89B8DA" type="image" value="4727_horoscope_20210531_163/assets/img/bg_common.jpg" fileLength="415193"/>
+				<content fileCRC="BB1505FA" type="image" value="4727_horoscope_20210531_163/assets/img/bg_welcome.jpg" fileLength="419582"/>
+			</range>
+		</page>
+		<page id="index.down">
+			<range stopDate="23122029" startDate="23102020">
+				<content fileCRC="E96CCF45" type="widget" value="4706_contact_20201022_172.widget" fileLength="1"/>
+				<content fileCRC="E96CCF45" type="widget" value="4511_whereAreKids_20201201_172.widget" fileLength="1"/>
+			</range>
+			<range stopDate="12072029" startDate="12052021">
+				<content fileCRC="E96CCF45" type="widget" value="4706_contact_20201022_172.widget" fileLength="1"/>
+				<content fileCRC="E96CCF45" type="widget" value="4511_whereAreKids_20201201_172.widget" fileLength="1"/>
+			</range>
+			<range stopDate="31122029" startDate="13072021">
+				<content fileCRC="E96CCF45" type="widget" value="4531_stickers_20201116_172.widget" fileLength="1"/>
+				<content fileCRC="E96CCF45" type="widget" value="4511_whereAreKids_20201201_172.widget" fileLength="1"/>
+			</range>
+			<range stopDate="11052029" startDate="24122020">
+				<content fileCRC="E96CCF45" type="widget" value="4531_stickers_20201116_172.widget" fileLength="1"/>
+				<content fileCRC="E96CCF45" type="widget" value="4511_whereAreKids_20201201_172.widget" fileLength="1"/>
+			</range>
+			<range>
+				<content fileCRC="59A915F5" type="image" value="4511_whereAreKids_20201201_172/assets/img/bg-1.png" fileLength="6541"/>
+				<content fileCRC="72ED7328" type="image" value="4511_whereAreKids_20201201_172/assets/img/bg-2.png" fileLength="5634"/>
+				<content fileCRC="9568CF1C" type="image" value="4511_whereAreKids_20201201_172/assets/img/bg-3.png" fileLength="5424"/>
+				<content fileCRC="47C76D55" type="image" value="4511_whereAreKids_20201201_172/assets/img/bg-4.png" fileLength="3885"/>
+				<content fileCRC="F6157F45" type="script" value="4511_whereAreKids_20201201_172/banner.js" fileLength="3924"/>
+				<content fileCRC="4B676D63" type="script" value="4511_whereAreKids_20201201_172/bundle.js" fileLength="487214"/>
+				<content fileCRC="F05D0C6D" type="image" value="4531_stickers_20201116_172/assets/img/bg.jpg" fileLength="283840"/>
+				<content fileCRC="C1E079C9" type="image" value="4531_stickers_20201116_172/assets/img/banner.png" fileLength="80631"/>
+				<content fileCRC="440853E5" type="script" value="4531_stickers_20201116_172/banner.js" fileLength="2541"/>
+				<content fileCRC="56038D" type="script" value="4531_stickers_20201116_172/bundle.js" fileLength="486093"/>
+				<content fileCRC="E96CCF45" type="widget" value="4511_whereAreKids_20201201_172.widget" fileLength="1"/>
+				<content fileCRC="930F94E0" type="image" value="4706_contact_20201022_172/assets/bg.png" fileLength="121853"/>
+				<content fileCRC="E96CCF45" type="widget" value="4706_contact_20201022_172.widget" fileLength="1"/>
+				<content fileCRC="E96CCF45" type="widget" value="4531_stickers_20201116_172.widget" fileLength="1"/>
+				<content fileCRC="62AB4640" type="script" value="4706_contact_20201022_172/banner.js" fileLength="2549"/>
+				<content fileCRC="383677EE" type="image" value="4511_whereAreKids_20201201_172/assets/img/hand.png" fileLength="319555"/>
+				<content fileCRC="6EFEB3B7" type="image" value="4511_whereAreKids_20201201_172/assets/img/bg-common.jpg" fileLength="63309"/>
+			</range>
+			<range stopDate="22102029" startDate="08012020">
+				<content fileCRC="E96CCF45" type="widget" value="4531_stickers_20201116_172.widget" fileLength="1"/>
+				<content fileCRC="E96CCF45" type="widget" value="4511_whereAreKids_20201201_172.widget" fileLength="1"/>
+			</range>
+		</page>
+		<page id="final.tech">
+			<range>
+				<content fileCRC="758A6EB2" type="script" value="4632_tele2_20200724_181/banner.js" fileLength="1481"/>
+				<content fileCRC="E96CCF45" type="widget" value="4632_tele2_20200724_181.widget" fileLength="1"/>
+			</range>
+			<range stopDate="05122030" startDate="05122019">
+				<content fileCRC="E96CCF45" type="widget" value="4632_tele2_20200724_181.widget" fileLength="1" prv_id="42"/>
+			</range>
+		</page>
+		<page id="final.bottom">
+			<range stopDate="23122029" startDate="23102020">
+				<content fileCRC="E96CCF45" type="widget" value="4707_contact_20201022_187.widget" fileLength="1" prv_id="31104,7559,27401,89867,89866,89869,7565,27405,89868,18318,18319,89875,89874,89876,26524,86943,91052,91055,91054,91057,31025,91056,91058,77365,91061,91060,83383,83385,26811,26813,18238,64704,6594,64706,21831,18514,72787,27605,72788,18518,27606,84951,74586,23772,27614,31329,26090,24174,29678,28404,89847,26106"/>
+				<content fileCRC="E96CCF45" type="widget" value="4653_flocktory_20201102_187.widget" fileLength="1" prv_id="1,2,3,3075,5891,3076,3077,3078,3079,2312,9,268,9998,3087,11024,529,785,20,22,67094,11288,13593,26,13595,13596,14108,29,13597,13598,9504,34,10018,35,36,38,40,296,4136,297,42,43,555,16431,50,10803,4661,4662,5686,55,11831,14395,828,1084,5958,11590,1352,2377,84,85,86,3930,3931,4702,863,866,1381,5737,8809,5738,5227,5739,5229,5232,5233,14194,372,5236,4215,5239,120,8824,8825,14970,3198,384,139,2443,1166,7824,2961,7827,7830,10648,25498,25499,5024,66977,66979,2212,2213,8613,65445,5798,8102,8615,6056,8616,8617,8618,6059,8619,15534,6063,8623,8624,15537,441,4550,460,1486,3022,53199,71635,1749,3541,1750,215,11224,475,2281,29673,2282,29674,2283,9963,29675,1516,2284,9964,1517,2285,2286,7406,2287,2288,2289,2290,2291,2292,2293,2294,2295,2296,251,9215"/>
+			</range>
+			<range stopDate="11052029" startDate="24122020">
+				<content fileCRC="E96CCF45" type="widget" value="4653_flocktory_20201102_187.widget" fileLength="1" prv_id="1,2,3,3075,5891,3076,3077,3078,3079,2312,9,268,9998,3087,11024,529,785,20,22,67094,11288,13593,26,13595,13596,14108,29,13597,13598,9504,34,10018,35,36,38,40,296,4136,297,42,43,555,16431,50,10803,4661,4662,5686,55,11831,14395,828,1084,5958,11590,1352,2377,84,85,86,3930,3931,4702,863,866,1381,5737,8809,5738,5227,5739,5229,5232,5233,14194,372,5236,4215,5239,120,8824,8825,14970,3198,384,139,2443,1166,7824,2961,7827,7830,10648,25498,25499,5024,66977,66979,2212,2213,8613,65445,5798,8102,8615,6056,8616,8617,8618,6059,8619,15534,6063,8623,8624,15537,441,4550,460,1486,3022,53199,71635,1749,3541,1750,215,11224,475,2281,29673,2282,29674,2283,9963,29675,1516,2284,9964,1517,2285,2286,7406,2287,2288,2289,2290,2291,2292,2293,2294,2295,2296,251,9215"/>
+			</range>
+			<range stopDate="31122029" startDate="13072021">
+				<content fileCRC="E96CCF45" type="widget" value="4653_flocktory_20201102_187.widget" fileLength="1" prv_id="1,2,3,3075,5891,3076,3077,3078,3079,2312,9,268,9998,3087,11024,529,785,20,22,67094,11288,13593,26,13595,13596,14108,29,13597,13598,9504,34,10018,35,36,38,40,296,4136,297,42,43,555,16431,50,10803,4661,4662,5686,55,11831,14395,828,1084,5958,11590,1352,2377,84,85,86,3930,3931,4702,863,866,1381,5737,8809,5738,5227,5739,5229,5232,5233,14194,372,5236,4215,5239,120,8824,8825,14970,3198,384,139,2443,1166,7824,2961,7827,7830,10648,25498,25499,5024,66977,66979,2212,2213,8613,65445,5798,8102,8615,6056,8616,8617,8618,6059,8619,15534,6063,8623,8624,15537,441,4550,460,1486,3022,53199,71635,1749,3541,1750,215,11224,475,2281,29673,2282,29674,2283,9963,29675,1516,2284,9964,1517,2285,2286,7406,2287,2288,2289,2290,2291,2292,2293,2294,2295,2296,251,9215"/>
+			</range>
+			<range stopDate="22102029" startDate="09122019">
+				<content fileCRC="E96CCF45" type="widget" value="4653_flocktory_20201102_187.widget" fileLength="1" prv_id="1,2,3,3075,5891,3076,3077,3078,3079,2312,9,268,9998,3087,11024,529,785,20,22,67094,11288,13593,26,13595,13596,14108,29,13597,13598,9504,34,10018,35,36,38,40,296,4136,297,42,43,555,16431,50,10803,4661,4662,5686,55,11831,14395,828,1084,5958,11590,1352,2377,84,85,86,3930,3931,4702,863,866,1381,5737,8809,5738,5227,5739,5229,5232,5233,14194,372,5236,4215,5239,120,8824,8825,14970,3198,384,139,2443,1166,7824,2961,7827,7830,10648,25498,25499,5024,66977,66979,2212,2213,8613,65445,5798,8102,8615,6056,8616,8617,8618,6059,8619,15534,6063,8623,8624,15537,441,4550,460,1486,3022,53199,71635,1749,3541,1750,215,11224,475,2281,29673,2282,29674,2283,9963,29675,1516,2284,9964,1517,2285,2286,7406,2287,2288,2289,2290,2291,2292,2293,2294,2295,2296,251,9215"/>
+			</range>
+			<range>
+				<content fileCRC="E96CCF45" type="widget" value="4707_contact_20201022_187.widget" fileLength="1"/>
+				<content fileCRC="E96CCF45" type="widget" value="4653_flocktory_20201102_187.widget" fileLength="1"/>
+				<content fileCRC="F605158C" type="image" value="4653_flocktory_20201102_187/assets/img/site/gift-big.svg" fileLength="1863"/>
+				<content fileCRC="FA5C949A" type="script" value="4653_flocktory_20201102_187/banner.js" fileLength="4672"/>
+				<content fileCRC="AABA0A67" type="script" value="4653_flocktory_20201102_187/bundle.js" fileLength="435105"/>
+				<content fileCRC="E2F50998" type="image" value="4653_flocktory_20201102_187/assets/img/banner/gift.svg" fileLength="1744"/>
+				<content fileCRC="B74C864A" type="image" value="4707_contact_20201022_187/assets/bg.png" fileLength="118251"/>
+				<content fileCRC="C9936255" type="script" value="4707_contact_20201022_187/banner.js" fileLength="2553"/>
+				<content fileCRC="85C9FA73" type="image" value="4653_flocktory_20201102_187/assets/img/site/gift.svg" fileLength="1897"/>
+				<content fileCRC="98E3600A" type="image" value="4653_flocktory_20201102_187/assets/img/site/arrow.svg" fileLength="378"/>
+				<content fileCRC="89617F2" type="image" value="4653_flocktory_20201102_187/assets/img/site/logos.png" fileLength="77684"/>
+			</range>
+			<range stopDate="12072029" startDate="12052021">
+				<content fileCRC="E96CCF45" type="widget" value="4707_contact_20201022_187.widget" fileLength="1" prv_id="31104,7559,27401,89867,89866,89869,7565,27405,89868,18318,18319,89875,89874,89876,26524,86943,91052,91055,91054,91057,31025,91056,91058,77365,91061,91060,83383,83385,26811,26813,18238,64704,6594,64706,21831,18514,72787,27605,72788,18518,27606,84951,74586,23772,27614,31329,26090,24174,29678,28404,89847,26106"/>
+				<content fileCRC="E96CCF45" type="widget" value="4653_flocktory_20201102_187.widget" fileLength="1" prv_id="1,2,3,3075,5891,3076,3077,3078,3079,2312,9,268,9998,3087,11024,529,785,20,22,67094,11288,13593,26,13595,13596,14108,29,13597,13598,9504,34,10018,35,36,38,40,296,4136,297,42,43,555,16431,50,10803,4661,4662,5686,55,11831,14395,828,1084,5958,11590,1352,2377,84,85,86,3930,3931,4702,863,866,1381,5737,8809,5738,5227,5739,5229,5232,5233,14194,372,5236,4215,5239,120,8824,8825,14970,3198,384,139,2443,1166,7824,2961,7827,7830,10648,25498,25499,5024,66977,66979,2212,2213,8613,65445,5798,8102,8615,6056,8616,8617,8618,6059,8619,15534,6063,8623,8624,15537,441,4550,460,1486,3022,53199,71635,1749,3541,1750,215,11224,475,2281,29673,2282,29674,2283,9963,29675,1516,2284,9964,1517,2285,2286,7406,2287,2288,2289,2290,2291,2292,2293,2294,2295,2296,251,9215"/>
+			</range>
+		</page>
+		<page id="index.up_right">
+			<range>
+				<content fileCRC="6EFEB3B7" type="image" value="4728_whereAreKids_20210531_166/assets/img/bg-common.jpg" fileLength="63309"/>
+				<content fileCRC="4B6C4D64" type="script" value="4728_whereAreKids_20210531_166/banner.js" fileLength="3597"/>
+				<content fileCRC="968CCC38" type="script" value="4728_whereAreKids_20210531_166/bundle.js" fileLength="487190"/>
+				<content fileCRC="383677EE" type="image" value="4728_whereAreKids_20210531_166/assets/img/hand.png" fileLength="319555"/>
+				<content fileCRC="E47C691" type="image" value="4728_whereAreKids_20210531_166/assets/img/logo.png" fileLength="3538"/>
+				<content fileCRC="E96CCF45" type="widget" value="4728_whereAreKids_20210531_166.widget" fileLength="1"/>
+				<content fileCRC="85643E1F" type="image" value="4728_whereAreKids_20210531_166/assets/img/banner-bg.png" fileLength="90235"/>
+			</range>
+			<range stopDate="31122029" startDate="08012020">
+				<content fileCRC="E96CCF45" type="widget" value="4728_whereAreKids_20210531_166.widget" fileLength="1"/>
+			</range>
+		</page>
+	</playlist>
+</playlists>

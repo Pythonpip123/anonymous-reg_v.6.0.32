@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<info>
+	<region-hierarchy>
+		<address id="1" name="Российская Федерация" type="1" level="1" regUICalculatedBy="0"/>
+		<address id="5" name="Приволжский" type="2" level="2" regUICalculatedBy="0"/>
+		<address id="55" name="Татарстан" type="8" level="3" regUICalculatedBy="1"/>
+		<address id="1061" name="Лениногорский" type="10" level="6" regUICalculatedBy="0"/>
+		<address id="4367" name="Лениногорск" type="5" level="6" regUICalculatedBy="0"/>
+		<address id="591657" name="Агадуллина" type="0" level="6" regUICalculatedBy="0"/>
+	</region-hierarchy>
+	<agent-id>5136688</agent-id>
+	<agent-inn>165920735623</agent-inn>
+	<aof-name>ИП Самсонов Ярослав Вячеславович</aof-name>
+	<aof-bank-acc>165920735623</aof-bank-acc>
+	<agt-contract>1024813/2241</agt-contract>
+	<aof-contact-phone>+79625585098</aof-contact-phone>
+	<offer-type>0</offer-type>
+	<prof-type>REG</prof-type>
+	<p-width>40</p-width>
+	<p-height>0</p-height>
+	<online-auth>1</online-auth>
+	<max-pay-amount>0</max-pay-amount>
+	<receipt-address>423254, Республика Татарстан (Татарстан), Лениногорский район, г Лениногорск, ул Агадуллина, д 18</receipt-address>
+	<terminal-phone>+79625585098</terminal-phone>
+	<osmp-general-phone>8-800-301-11-31</osmp-general-phone>
+	<terminal-type>4</terminal-type>
+	<ftp-home>/!anonymous/</ftp-home>
+	<agt-country-code>643</agt-country-code>
+	<left-margin>1</left-margin></info>
